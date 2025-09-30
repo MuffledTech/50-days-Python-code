@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 50 Days of Python Codes
 
 📘 A beginner-to-advanced Python learning repo that covers everything from the basics to real-world projects.
@@ -17,3 +18,4 @@
 
 ---
 ⭐ Star this repo if you find it useful!
+=======
